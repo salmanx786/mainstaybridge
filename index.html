@@ -175,7 +175,7 @@ nav {
 .section-desc { color: var(--muted); font-size: 1rem; max-width: 540px; line-height: 1.7; margin-bottom: 3rem; }
 
 /* PROBLEM */
-.problem-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
+.problem-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
 .problem-card { background: var(--dark); padding: 2rem; transition: background 0.2s; }
 .problem-card:hover { background: var(--card); }
 .problem-icon { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--accent-dim); border-radius: 3px; margin-bottom: 1.25rem; font-size: 1.1rem; }
@@ -245,7 +245,7 @@ nav {
 
 /* MARKETS */
 .markets-section { background: var(--dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.markets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 3rem; }
+.markets-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 3rem; }
 .market-item { background: var(--dark); padding: 1.5rem; transition: background 0.2s; }
 .market-item:hover { background: var(--card); }
 .market-name { font-size: 0.95rem; font-weight: 600; color: var(--text); margin-bottom: 0.2rem; }
@@ -257,8 +257,8 @@ nav {
 .founders-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
 .founder-card { background: var(--card); border: 1px solid var(--border-light); border-radius: 4px; overflow: hidden; flex-direction: column; transition: border-color 0.2s; }
 .founder-card:hover { border-color: var(--accent); }
-.founder-img-wrap { width: 100%; height: 280px; overflow: hidden; background: var(--border); }
-.founder-img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: grayscale(20%); transition: filter 0.3s, transform 0.3s; }
+.founder-img-wrap { width: 100%; height: 320px; overflow: hidden; background: var(--border); }
+.founder-img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(20%); transition: filter 0.3s, transform 0.3s; }
 .founder-card:hover .founder-img { filter: grayscale(0%); transform: scale(1.03); }
 .founder-info { padding: 1.75rem; }
 .founder-name { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 0.06em; color: var(--white); margin-bottom: 0.25rem; }
@@ -298,9 +298,12 @@ footer p { font-size: 0.8rem; color: var(--muted); }
   .deliver-intro, .offer-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
   .steps-grid { grid-template-columns: 1fr; }
   nav .nav-links { display: none; }
+  .markets-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 700px) {
   .founders-grid { grid-template-columns: 1fr; }
+  .problem-grid { grid-template-columns: 1fr; }
+  .markets-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
   .hero h1 { font-size: 3rem; }
@@ -308,6 +311,7 @@ footer p { font-size: 0.8rem; color: var(--muted); }
   .deliverable-item { grid-template-columns: 36px 1fr; }
   .deliverable-item .d-tag { display: none; }
   .insight-strip-inner { flex-direction: column; gap: 0.5rem; }
+  .markets-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 /* ANIMATIONS */
