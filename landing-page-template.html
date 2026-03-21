@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO — swap CITY_NAME and CITY_SLUG per page -->
+  <title>Google Ads for Roofing Contractors in CITY_NAME, TX | Mainstay Bridge</title>
+  <meta name="description" content="Mainstay Bridge runs Google Ads exclusively for CITY_NAME roofing contractors. 20 qualified inbound calls in 60 days — or a full refund. Monthly billing. No long contracts."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://mainstaybridge.com/CITY_SLUG/"/>
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Google Ads for Roofing Contractors — CITY_NAME TX",
+    "provider": {"@type": "Organization", "name": "Mainstay Bridge", "url": "https://mainstaybridge.com"},
+    "areaServed": {"@type": "City", "name": "CITY_NAME", "containedIn": {"@type": "State", "name": "Texas"}},
+    "description": "Google Ads management for CITY_NAME roofing contractors with a 20-call guarantee in 60 days."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Source+Serif+4:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --sky:      #1B3A5C;
+      --clay:     #C05C2A;
+      --clay-dk:  #9A3F18;
+      --sun:      #F2A93B;
+      --caliche:  #F0EBE0;
+      --paper:    #FAF7F2;
+      --iron:     #3A3530;
+      --iron-mid: #5C544A;
+      --iron-lt:  #8C8070;
+      --border:   rgba(58,53,48,0.14);
+      --white:    #fff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--caliche);
+      color: var(--iron);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    h1,h2,h3 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .mono {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75em;
+      letter-spacing: 0.08em;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--iron);
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--caliche);
+    }
+    .nav-logo em { color: var(--clay); font-style: normal; }
+
+    .nav-back {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--iron-lt);
+      transition: color 0.2s;
+    }
+    .nav-back:hover { color: var(--caliche); }
+
+    /* ── HERO ── */
+    .lp-hero {
+      background: var(--sky);
+      padding: 64px 32px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lp-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--clay), var(--sun), var(--clay));
+    }
+
+    /* Sun orb */
+    .lp-sun {
+      position: absolute;
+      top: 20px; right: 8%;
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,169,59,0.35) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .lp-hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .lp-city-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun);
+      background: rgba(242,169,59,0.1);
+      border: 1px solid rgba(242,169,59,0.25);
+      padding: 5px 12px;
+      margin-bottom: 24px;
+    }
+
+    .lp-hero h1 {
+      font-size: clamp(38px, 6vw, 72px);
+      color: var(--caliche);
+      line-height: 0.95;
+      margin-bottom: 20px;
+    }
+
+    .lp-hero h1 .city { color: var(--sun); }
+
+    .lp-hero-sub {
+      font-size: 1rem;
+      color: rgba(240,235,224,0.7);
+      max-width: 500px;
+      margin-bottom: 36px;
+      line-height: 1.75;
+    }
+
+    /* ── GUARANTEE STRIP ── */
+    .g-strip {
+      background: var(--clay);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .g-strip-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .g-strip-item strong {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--white);
+      letter-spacing: 0.05em;
+    }
+
+    /* ── MAIN LAYOUT ── */
+    .lp-body {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 64px 32px;
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 48px;
+      align-items: start;
+    }
+
+    /* ── LEFT: WHAT YOU GET ── */
+    .lp-left {}
+
+    .lp-section-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--clay);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lp-section-label::before {
+      content: '';
+      width: 20px; height: 2px;
+      background: var(--clay);
+      flex-shrink: 0;
+    }
+
+    .lp-left h2 {
+      font-size: clamp(28px, 3.5vw, 42px);
+      color: var(--iron);
+      margin-bottom: 20px;
+      line-height: 1.05;
+    }
+
+    .lp-left p {
+      font-size: 0.97rem;
+      color: var(--iron-mid);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    /* Checklist */
+    .check-list {
+      list-style: none;
+      margin: 28px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 16px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--clay);
+    }
+
+    .check-icon {
+      width: 20px; height: 20px;
+      background: var(--clay);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .check-icon svg { width: 10px; height: 10px; stroke: white; stroke-width: 3; }
+
+    .check-text strong {
+      display: block;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 3px;
+      color: var(--iron);
+    }
+
+    .check-text span {
+      font-size: 0.82rem;
+      color: var(--iron-mid);
+      line-height: 1.5;
+    }
+
+    /* City-specific note */
+    .city-note {
+      background: rgba(27,58,92,0.06);
+      border: 1px solid rgba(27,58,92,0.15);
+      border-left: 3px solid var(--sky);
+      padding: 18px 20px;
+      margin-top: 28px;
+    }
+
+    .city-note-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sky);
+      margin-bottom: 8px;
+    }
+
+    .city-note p {
+      font-size: 0.88rem;
+      color: var(--iron-mid);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* ── RIGHT: FORM ── */
+    .lp-form-wrap {
+      position: sticky;
+      top: 24px;
+    }
+
+    .lp-form-card {
+      background: var(--sky);
+      color: var(--caliche);
+      padding: 36px 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lp-form-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--clay), var(--sun));
+    }
+
+    .form-card-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun);
+      margin-bottom: 12px;
+    }
+
+    .lp-form-card h3 {
+      font-size: 1.5rem;
+      color: var(--caliche);
+      margin-bottom: 8px;
+      line-height: 1.1;
+    }
+
+    .lp-form-card p {
+      font-size: 0.82rem;
+      color: rgba(240,235,224,0.55);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    /* Form fields */
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(240,235,224,0.45);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(240,235,224,0.15);
+      color: var(--caliche);
+      font-family: 'Source Serif 4', serif;
+      font-size: 0.95rem;
+      padding: 11px 14px;
+      outline: none;
+      transition: border-color 0.2s;
+      appearance: none;
+      border-radius: 0;
+    }
+
+    .field input::placeholder { color: rgba(240,235,224,0.25); }
+    .field input:focus,
+    .field select:focus { border-color: var(--clay); }
+
+    .field select option { background: var(--sky); color: var(--caliche); }
+
+    .form-submit {
+      width: 100%;
+      background: var(--clay);
+      color: var(--white);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px;
+      border: none;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s, transform 0.15s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .form-submit:hover { background: var(--clay-dk); transform: translateY(-1px); }
+
+    .form-note {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(240,235,224,0.3);
+      text-align: center;
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+
+    /* Guarantee mini-badge */
+    .form-guarantee {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(192,92,42,0.15);
+      border: 1px solid rgba(192,92,42,0.3);
+      padding: 12px 14px;
+      margin-top: 16px;
+    }
+
+    .fg-num {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--sun);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .fg-text {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.62rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: rgba(240,235,224,0.55);
+      line-height: 1.5;
+    }
+
+    /* ── MATH STRIP ── */
+    .math-strip {
+      background: var(--paper);
+      border-top: 2px solid var(--border);
+      border-bottom: 2px solid var(--border);
+      padding: 40px 32px;
+    }
+
+    .math-strip-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+
+    .math-cell {
+      background: var(--caliche);
+      border: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    .math-cell-num {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      color: var(--clay);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .math-cell-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--iron-lt);
+      line-height: 1.5;
+    }
+
+    /* ── BOTTOM CTA ── */
+    .lp-bottom {
+      background: var(--iron);
+      padding: 56px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lp-bottom::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--clay), var(--sun), var(--clay), transparent);
+    }
+
+    .lp-bottom h2 {
+      font-size: clamp(32px, 5vw, 56px);
+      color: var(--caliche);
+      margin-bottom: 16px;
+    }
+    .lp-bottom h2 em { font-style: normal; color: var(--sun); }
+
+    .lp-bottom p {
+      font-size: 0.95rem;
+      color: rgba(240,235,224,0.5);
+      max-width: 420px;
+      margin: 0 auto 28px;
+      line-height: 1.75;
+    }
+
+    /* ── BTN ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--clay);
+      color: var(--white);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      border: none; cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--clay-dk); transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--iron);
+      border-top: 1px solid rgba(240,235,224,0.07);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .f-logo {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--caliche);
+    }
+    .f-logo em { color: var(--clay); font-style: normal; }
+
+    .f-copy {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.07em;
+      color: rgba(240,235,224,0.2);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 720px) {
+      .lp-body { grid-template-columns: 1fr; padding: 48px 20px; }
+      .lp-form-wrap { position: static; }
+      .math-strip-inner { grid-template-columns: 1fr; }
+      .g-strip { gap: 20px; padding: 16px 20px; }
+      nav { padding: 14px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Mainstay<em>Bridge</em></div>
+  <a href="https://mainstaybridge.com" class="nav-back">← Back to main site</a>
+</nav>
+
+<!-- HERO -->
+<section class="lp-hero">
+  <div class="lp-sun"></div>
+  <div class="lp-hero-inner">
+    <div class="lp-city-tag">
+      📍 CITY_NAME, Texas · Roofing Only
+    </div>
+    <h1>
+      CITY_NAME roofers.<br>
+      <span class="city">Top of Google.</span><br>
+      Guaranteed.
+    </h1>
+    <p class="lp-hero-sub">
+      When a homeowner's roof gets hit by hail in CITY_NAME, they search Google within hours. We put your company at the top of that search — exclusively. 20 qualified inbound calls in 60 days or a full refund.
+    </p>
+    <a href="#form" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.64 19.79 19.79 0 01.04 1.05 2 2 0 012 .04h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 13.92z"/></svg>
+      Get Your Free CITY_NAME Audit
+    </a>
+  </div>
+</section>
+
+<!-- GUARANTEE STRIP -->
+<div class="g-strip">
+  <div class="g-strip-item"><strong>20 Calls</strong> Guaranteed in 60 Days</div>
+  <div class="g-strip-item"><strong>$1,500/mo</strong> Management Fee</div>
+  <div class="g-strip-item"><strong>Monthly Billing</strong> — Cancel After 60 Days</div>
+  <div class="g-strip-item"><strong>Your Ad Account</strong> — You Own It</div>
+</div>
+
+<!-- MAIN BODY -->
+<div class="lp-body">
+
+  <!-- LEFT -->
+  <div class="lp-left">
+    <div class="lp-section-label">What You Get</div>
+    <h2>Your phone ringing<br>with CITY_NAME<br>homeowners.</h2>
+
+    <p>We build and manage your Google Ads campaign — targeting homeowners in CITY_NAME actively searching for roof repair, replacement, and storm damage inspection right now. Your ad spend goes directly to Google. You own the account. We manage it weekly.</p>
+
+    <ul class="check-list">
+      <li class="check-item">
+        <div class="check-icon">
+          <svg viewBox="0 0 12 12"><polyline points="1,6 4,10 11,2" fill="none"/></svg>
+        </div>
+        <div class="check-text">
+          <strong>Google Ads Campaign — Built for Roofing</strong>
+          <span>High-intent keywords, call-only mobile formats, zip code targeting. Live in 7 days.</span>
+        </div>
+      </li>
+      <li class="check-item">
+        <div class="check-icon">
+          <svg viewBox="0 0 12 12"><polyline points="1,6 4,10 11,2" fill="none"/></svg>
+        </div>
+        <div class="check-text">
+          <strong>Call Tracking & Recording</strong>
+          <span>Every call tracked, recorded, and reported. Monday morning report every week — no guessing.</span>
+        </div>
+      </li>
+      <li class="check-item">
+        <div class="check-icon">
+          <svg viewBox="0 0 12 12"><polyline points="1,6 4,10 11,2" fill="none"/></svg>
+        </div>
+        <div class="check-text">
+          <strong>Missed-Call Text-Back</strong>
+          <span>Someone calls while you're on the roof — they get an automatic text in 60 seconds. Recovers 30–40% of missed calls.</span>
+        </div>
+      </li>
+      <li class="check-item">
+        <div class="check-icon">
+          <svg viewBox="0 0 12 12"><polyline points="1,6 4,10 11,2" fill="none"/></svg>
+        </div>
+        <div class="check-text">
+          <strong>Hail Event Budget Increase</strong>
+          <span>When hail hits CITY_NAME, we increase your daily budget within 24 hours to capture the search spike before storm chasers set up their ads.</span>
+        </div>
+      </li>
+      <li class="check-item">
+        <div class="check-icon">
+          <svg viewBox="0 0 12 12"><polyline points="1,6 4,10 11,2" fill="none"/></svg>
+        </div>
+        <div class="check-text">
+          <strong>Lead Follow-Up Sequence</strong>
+          <span>Leads that don't book immediately get 3 automated follow-up texts over 7 days. Recovers 15–20% of leads that go cold.</span>
+        </div>
+      </li>
+    </ul>
+
+    <!-- SWAP THIS BLOCK PER CITY -->
+    <div class="city-note">
+      <div class="city-note-label">📍 CITY_NAME Market Notes</div>
+      <p>
+        <!-- LUBBOCK: "Lubbock averages 7–9 significant hail events per year with primary season running April through June. Search volume for roofing keywords peaks sharply within 48 hours of a storm event." -->
+        <!-- MIDLAND: "Midland sits at the heart of the Permian Basin — high income demographics and above-average job values. Homeowners here act fast after storm damage and insurance claim volumes are high." -->
+        <!-- ODESSA: "Odessa sees dense residential roofing demand and a high concentration of insurance-driven replacement jobs. Low ad competition currently means strong cost-per-call rates." -->
+        <!-- AMARILLO: "Amarillo's Panhandle location means wind damage is as significant as hail. Active storm season runs May through July. Growing suburban expansion is increasing replacement demand." -->
+        <!-- ABILENE: "Abilene has steady year-round replacement demand with below-average ad competition — one of the strongest cost-per-call markets in West Texas right now." -->
+        <!-- SAN ANGELO: "San Angelo is an emerging market with minimal Google Ads competition in roofing. Early movers will establish dominance before the market becomes contested." -->
+        PASTE CITY-SPECIFIC NOTE HERE
+      </p>
+    </div>
+  </div>
+
+  <!-- RIGHT: FORM -->
+  <div class="lp-form-wrap" id="form">
+    <div class="lp-form-card">
+      <div class="form-card-label">// Free Market Audit — CITY_NAME</div>
+      <h3>See what's happening<br>in your market.</h3>
+      <p>15 minutes. We show you real search volume, real competitor ad spend, and tell you honestly if we're the right fit. No pitch deck. No pressure.</p>
+
+      <!-- 
+        IMPLEMENTATION NOTE:
+        Replace this form with your Calendly embed:
+        <div class="calendly-inline-widget" data-url="https://calendly.com/mainstaybridge?hide_event_type_details=1&primary_color=c05c2a" style="min-width:280px;height:420px;"></div>
+        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+        
+        OR keep this form and POST to your backend / Zapier / GoHighLevel webhook
+      -->
+
+      <div class="field">
+        <label>Your Name</label>
+        <input type="text" placeholder="John Smith" name="name" required/>
+      </div>
+      <div class="field">
+        <label>Company Name</label>
+        <input type="text" placeholder="Smith Roofing Co." name="company" required/>
+      </div>
+      <div class="field">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="(432) 555-0100" name="phone" required/>
+      </div>
+      <div class="field">
+        <label>How many crews are you running?</label>
+        <select name="crews" required>
+          <option value="" disabled selected>Select...</option>
+          <option value="1">1 crew</option>
+          <option value="2-3">2–3 crews</option>
+          <option value="4-6">4–6 crews</option>
+          <option value="7+">7+ crews</option>
+        </select>
+      </div>
+
+      <button type="submit" class="form-submit">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.64 19.79 19.79 0 01.04 1.05 2 2 0 012 .04h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 13.92z"/></svg>
+        Book Free Audit Call
+      </button>
+      <div class="form-note">We call within 1 business day · No spam · No commitment</div>
+
+      <div class="form-guarantee">
+        <div class="fg-num">20</div>
+        <div class="fg-text">Qualified calls in 60 days<br>or we refund every dollar</div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /lp-body -->
+
+<!-- MATH STRIP -->
+<div class="math-strip">
+  <div class="math-strip-inner">
+    <div class="math-cell">
+      <div class="math-cell-num">20</div>
+      <div class="math-cell-label">Qualified calls<br>guaranteed / 60 days</div>
+    </div>
+    <div class="math-cell">
+      <div class="math-cell-num">$14k</div>
+      <div class="math-cell-label">Average roofing job<br>value in Texas</div>
+    </div>
+    <div class="math-cell">
+      <div class="math-cell-num">12×</div>
+      <div class="math-cell-label">Conservative ROI<br>on total spend</div>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM CTA -->
+<section class="lp-bottom">
+  <h2>
+    CITY_NAME's best roofer<br>
+    should be <em>most visible.</em>
+  </h2>
+  <p>15 minutes. Real market data. Straight answer on whether we're the right fit.</p>
+  <a href="https://calendly.com/mainstaybridge" class="btn">
+    Book Your Free Audit
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-logo">Mainstay<em>Bridge</em></div>
+  <div class="f-copy">Google Ads · West Texas Roofing Only · © 2025 Mainstay Bridge</div>
+</footer>
+
+</body>
+</html>

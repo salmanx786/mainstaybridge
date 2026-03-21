@@ -1,0 +1,28 @@
+# Mainstay Bridge — Netlify Redirects
+
+# ── ROOT FIX ─────────────────────────────────────────
+# Serve index.html directly at / with a 200 (not a redirect)
+# This stops the / → /index.html redirect chain Google flags
+/                 /index.html       200
+
+# ── WWW → NON-WWW ────────────────────────────────────
+# Also set primary domain in Netlify Dashboard > Domain Settings
+https://www.mainstaybridge.com/*  https://mainstaybridge.com/:splat  301!
+
+# ── CITY LANDING PAGES ───────────────────────────────
+# Both with and without trailing slash → serve directly, no bounce
+/lubbock          /lubbock/index.html     200
+/lubbock/         /lubbock/index.html     200
+/midland          /midland/index.html     200
+/midland/         /midland/index.html     200
+/odessa           /odessa/index.html      200
+/odessa/          /odessa/index.html      200
+/amarillo         /amarillo/index.html    200
+/amarillo/        /amarillo/index.html    200
+/abilene          /abilene/index.html     200
+/abilene/         /abilene/index.html     200
+/san-angelo       /san-angelo/index.html  200
+/san-angelo/      /san-angelo/index.html  200
+
+# ── 404 FALLBACK ─────────────────────────────────────
+/*                /index.html             200
